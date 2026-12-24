@@ -1,3 +1,4 @@
+import Connect from "./Connect.jsx";
 export default function About({ onBack }) {
   return (
     <div className="app">
@@ -49,6 +50,7 @@ export default function About({ onBack }) {
                 believed that no learner's location should limit how well they can study,
                 and then built this app to prove it.
               </p>
+              <Connect />
             </div>
           </div>
 

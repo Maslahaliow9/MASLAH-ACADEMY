@@ -1,3 +1,4 @@
+import Connect from "./Connect.jsx";
 import { useEffect, useState } from "react";
 import { supabase } from "./lib/supabase.js";
 
@@ -78,6 +79,8 @@ export default function PendingApproval({ code: initialCode, onApproved, onLogou
         <button type="button" className="pending-logout" onClick={onLogout}>
           Log out
         </button>
+
+        <Connect title="Send your code to the founder" />
       </div>
     </div>
   );

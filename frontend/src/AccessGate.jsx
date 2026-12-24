@@ -1,3 +1,4 @@
+import Connect from "./Connect.jsx";
 import { useState } from "react";
 
 // A shared access code gates the app before anything else loads.
@@ -92,6 +93,7 @@ export default function AccessGate({ children, onGranted }) {
         </form>
 
         <p className="access-footnote">Don't have a code? Ask the founders.</p>
+        <Connect />
       </div>
     </div>
   );

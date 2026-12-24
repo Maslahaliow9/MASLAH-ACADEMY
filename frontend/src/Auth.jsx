@@ -1,3 +1,4 @@
+import Connect from "./Connect.jsx";
 import { useState } from "react";
 import { supabase } from "./lib/supabase.js";
 
@@ -159,6 +160,8 @@ export default function Auth({ onAuthed, onPendingApproval }) {
             {loading ? "Please wait…" : mode === "signup" ? "Create account" : "Log in"}
           </button>
         </form>
+
+        <Connect />
       </div>
     </div>
   );

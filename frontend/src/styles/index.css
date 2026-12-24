@@ -1359,3 +1359,14 @@ button { font-family: inherit; }
   .bookmark-book, .bookmark-text { color: #000 !important; }
   .bookmark-text { max-height: none; overflow: visible; }
 }
+
+/* ---------- Founder contacts ---------- */
+.connect { margin-top: 1.3rem; padding-top: 1rem; border-top: 1px solid var(--line); text-align: center; }
+.connect-title { margin: 0 0 0.6rem; font-size: 0.8rem; font-weight: 600; color: var(--text-muted); }
+.connect-icons { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.45rem; }
+.connect-icons a { width: 36px; height: 36px; display: grid; place-items: center; border-radius: 50%; background: #1b6cf2; }
+.connect-icons a:hover { background: #1456c4; }
+.connect-icons a:focus-visible { outline: 2px solid var(--maroon); outline-offset: 2px; }
+.connect-icons img { width: 17px; height: 17px; filter: invert(1); }
+.founder-card .connect { text-align: left; }
+.founder-card .connect-icons { justify-content: flex-start; }
